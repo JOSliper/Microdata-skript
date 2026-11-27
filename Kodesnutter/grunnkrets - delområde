@@ -6,12 +6,12 @@ let år = 2026
 let dato_år = $år ++ "-01-01"
 
 
-//henter befolking etter kommune
+//henter befolkning etter kommune
 import fdb/BEFOLKNING_KOMMNR_FORMELL $dato_år as bosted  ++ $år
 generate Kommune = substr(bosted ++ $år,1,4)
 generate Fylke = substr(bosted ++ $år,1,2)
 
-//henter befolking etter grunnkret
+//henter befolkning etter grunnkret
 import fdb/BEFOLKNING_GRUNNKRETS $dato_år as Grunnkrets ++ $år
 generate KommuneG = substr(Grunnkrets ++ $år,1,4)
 generate FylkeG = substr(Grunnkrets ++ $år,1,2)
