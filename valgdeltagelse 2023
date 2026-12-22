@@ -14,7 +14,7 @@ import fdb/VALG_STEMT_SSB 2023-09-11 as stemt
 tabulate Vfylke stemt, missing
 tabulate Vfylke stemt, missing rowpct
 
-//filterer ut bare Trøndelag (ikke i bruk)
+//filterer ut bare Trøndelag 
 keep if Vfylke == '50'
 
 //legger til kjønn
